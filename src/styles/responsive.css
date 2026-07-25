@@ -1,0 +1,146 @@
+/* Tablets */
+@media (max-width: 992px){
+
+    .navbar{
+        padding: 15px 20px;
+    }
+
+    .navbar ul{
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image,
+    .about-content{
+        width: 100%;
+    }
+
+    .projects-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid,
+    .skills-grid,
+    .process-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+
+/* Phones */
+@media (max-width:768px){
+
+    body{
+        overflow-x:hidden;
+    }
+
+    section{
+        padding:80px 20px;
+    }
+
+    h1{
+        font-size:2.2rem;
+    }
+
+    h2{
+        font-size:2rem;
+    }
+
+    p{
+        font-size:1rem;
+    }
+
+    .navbar{
+        width:100%;
+        padding:15px;
+    }
+
+    .navbar ul{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .home{
+        min-height:100vh;
+        background-position:center;
+        background-size:cover;
+    }
+
+    .hero-footer{
+        padding:15px;
+        text-align:center;
+    }
+
+    .about-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .profile-image{
+        width:250px;
+        max-width:90%;
+    }
+
+    .about-logo{
+        width:140px;
+    }
+
+    .projects-grid{
+        grid-template-columns:1fr;
+    }
+
+    .project-card img{
+        width:100%;
+        height:220px;
+        object-fit:cover;
+    }
+
+    .services-grid,
+    .skills-grid,
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .contact-container{
+        flex-direction:column;
+    }
+
+    .contact-form,
+    .contact-info{
+        width:100%;
+    }
+}
+
+
+/* Small phones */
+@media (max-width:480px){
+
+    .navbar ul{
+        font-size:15px;
+        gap:12px;
+    }
+
+    .profile-image{
+        width:200px;
+    }
+
+    .project-card img{
+        height:180px;
+    }
+
+    .hero-footer p{
+        font-size:14px;
+    }
+
+    .social-links{
+        gap:15px;
+    }
+}
