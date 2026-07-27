@@ -1,3 +1,4 @@
+import { useState } from "react";
 import "../../styles/services.css";
 import{
     FaCode,
@@ -9,6 +10,7 @@ import{
 } from "react-icons/fa";
 
 function Services(){
+    const [error, setError] =useState("");
     const handleHire = (e) =>{
         e.preventDefault();
         const service = document.getElementById("service").value;
@@ -16,13 +18,14 @@ function Services(){
         const budget = document.getElementById("budget").value;
         const deadline = document.getElementById("deadline").value;
         if(!service){
-            alert("Please select a service.");
+            setError("Please select a service.");
             return;
         }
         if(!description){
-            alert("Please describe your project.");
+            setError("Please describe your project.");
             return;
         }
+        setError("");
 
         const message = `Hello Bravin, I'm interested in your ${service} service.
         Project Description:
@@ -160,6 +163,9 @@ function Services(){
                         type="date"
                         id="deadline"
                     />
+
+                    {error && <p
+                    className="form-error">{error}</p>}
 
                     <button type="submit">
                         Hire Me on WhatsApp

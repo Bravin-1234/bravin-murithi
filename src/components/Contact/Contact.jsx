@@ -6,9 +6,11 @@ import {
     FaPhoneAlt,
     FaFacebook,
     FaInstagram,
-    FaTiktok
+    FaTiktok,
+    FaLinkedin
+    
 } from "react-icons/fa";
-
+import { SiFiverr } from "react-icons/si";
 function Contact() {
 
     return (
@@ -94,6 +96,30 @@ function Contact() {
                             <FaTiktok />
 
                             <span>@bravin1443</span>
+
+                        </a>
+
+                        <a
+                        href="https://www.linkedin.com/in/bravin-murithi-939511325"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >
+                        
+                            <FaLinkedin/> 
+
+                            <span>Bravin Murithi</span>
+
+                        </a>
+
+                         <a
+                        href="https://www.fiverr.com/in/bravin_murithi"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >
+                        
+                            <SiFiverr/> 
+
+                            <span>@bravin_murithi</span>
 
                         </a>
 
