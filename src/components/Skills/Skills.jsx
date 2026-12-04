@@ -1,13 +1,9 @@
 import "../../styles/skills.css";
 
 import {
-    FaHtml5,
-    FaCss3Alt,
-    FaJs,
-    FaReact,
-    FaPython,
-    FaGitAlt,
-    FaGithub,
+    FaBullhorn,
+    FaPenNib,
+    FaLaptopCode,
     FaDatabase,
     FaPaintBrush
 } from "react-icons/fa";
@@ -16,14 +12,10 @@ function Skills() {
 
     const skills = [
 
-        { icon: <FaHtml5 />, name: "HTML5" },
-        { icon: <FaCss3Alt />, name: "CSS3" },
-        { icon: <FaJs />, name: "JavaScript" },
-        { icon: <FaReact />, name: "React" },
-        { icon: <FaPython />, name: "Python" },
-        { icon: <FaDatabase />, name: "Flask & MySQL" },
-        { icon: <FaGitAlt />, name: "Git" },
-        { icon: <FaGithub />, name: "GitHub" },
+        { icon: <FaBullhorn />, name: "Digital Marketing" },
+        { icon: <FaPenNib />, name: "Copywriting" },
+        { icon: <FaLaptopCode />, name: "Web Design" },
+        { icon: <FaDatabase />, name: "MySQL" },
         { icon: <FaPaintBrush />, name: "Graphic Design" }
 
     ];
@@ -32,10 +24,10 @@ function Skills() {
 
         <section className="skills">
 
-            <h2>Technical Skills</h2>
+            <h2>Skills</h2>
 
             <p className="skills-subtitle">
-                Technologies and tools I use to build modern digital solutions.
+                My expertise include:
             </p>
 
             <div className="skills-grid">

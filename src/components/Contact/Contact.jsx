@@ -5,12 +5,11 @@ import {
     FaEnvelope,
     FaPhoneAlt,
     FaFacebook,
-    FaInstagram,
     FaTiktok,
     FaLinkedin
-    
 } from "react-icons/fa";
 import { SiFiverr } from "react-icons/si";
+
 function Contact() {
 
     return (
@@ -64,7 +63,7 @@ function Contact() {
                         </a>
 
                         <a
-                            href="https://www.facebook.com/"
+                            href="https://www.facebook.com/share/1H6aTLohKF/"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
@@ -76,19 +75,7 @@ function Contact() {
                         </a>
 
                         <a
-                            href="https://www.instagram.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-
-                            <FaInstagram />
-
-                            <span>@bravinmurithi</span>
-
-                        </a>
-
-                        <a
-                            href="https://www.tiktok.com/@bravin1443"
+                            href="https://www.tiktok.com/@bravin1443?_r=1&_t=ZS-9BwkwlSGhEa"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
@@ -100,24 +87,24 @@ function Contact() {
                         </a>
 
                         <a
-                        href="https://www.linkedin.com/in/bravin-murithi-939511325"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                            href="https://www.linkedin.com/in/bravin-murithi-939511325"
+                            target="_blank"
+                            rel="noopener noreferrer"
                         >
-                        
-                            <FaLinkedin/> 
+
+                            <FaLinkedin />
 
                             <span>Bravin Murithi</span>
 
                         </a>
 
-                         <a
-                        href="https://www.fiverr.com/in/bravin_murithi"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        <a
+                            href="https://www.fiverr.com/in/bravin_murithi"
+                            target="_blank"
+                            rel="noopener noreferrer"
                         >
-                        
-                            <SiFiverr/> 
+
+                            <SiFiverr />
 
                             <span>@bravin_murithi</span>
 

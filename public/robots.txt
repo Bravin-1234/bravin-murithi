@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bravin-murithi.vercel.app/sitemap.xml

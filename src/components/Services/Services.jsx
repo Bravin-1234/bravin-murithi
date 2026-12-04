@@ -1,39 +1,40 @@
 import { useState } from "react";
 import "../../styles/services.css";
-import{
-    FaCode,
+import {
     FaLaptopCode,
-    FaPalette,
     FaDatabase,
-    FaPython,
-    FaMobileAlt
+    FaPalette,
+    FaBullhorn,
+    FaPenNib
 } from "react-icons/fa";
 
-function Services(){
-    const [error, setError] =useState("");
-    const handleHire = (e) =>{
+function Services() {
+    const [error, setError] = useState("");
+
+    const handleHire = (e) => {
         e.preventDefault();
         const service = document.getElementById("service").value;
         const description = document.getElementById("description").value.trim();
         const budget = document.getElementById("budget").value;
         const deadline = document.getElementById("deadline").value;
-        if(!service){
+
+        if (!service) {
             setError("Please select a service.");
             return;
         }
-        if(!description){
+        if (!description) {
             setError("Please describe your project.");
             return;
         }
         setError("");
 
         const message = `Hello Bravin, I'm interested in your ${service} service.
-        Project Description:
-        ${description}
-        Estimated Budget:
-        ${budget || "Not specified"}
-        Estimated Deadline:
-        ${deadline || "Not specified"}`;
+Project Description:
+${description}
+Estimated Budget:
+${budget || "Not specified"}
+Estimated Deadline:
+${deadline || "Not specified"}`;
 
         window.open(
             `https://wa.me/254745406292?text=${encodeURIComponent(message)}`,
@@ -41,62 +42,50 @@ function Services(){
         );
     };
 
-    return(
+    return (
         <section className="services" id="services">
 
             <h2>My Services</h2>
             <div className="services-grid">
-                <div className="service-card">
-                    <FaLaptopCode/>
-                    <h3>Website Development</h3>
-                    <p>
-                        Modern, responsive and professional websites.
-                    </p>
-
-                </div>
 
                 <div className="service-card">
-                    <FaCode />
-                    <h3>Frontend Development</h3>
+                    <FaLaptopCode />
+                    <h3>Web Development</h3>
                     <p>
-                        Beautiful user interfaces built with React.
+                        Modern, responsive websites tailored for businesses, portfolios, and custom web applications.
                     </p>
                 </div>
 
                 <div className="service-card">
                     <FaDatabase />
-                    <h3>Backend Development</h3>
+                    <h3>Databases & APIs</h3>
                     <p>
-                        Flask APIs, databases and authentication systems.
+                        Structured database management, backend systems, and seamless third-party API integrations.
                     </p>
-
-                </div>    
-
-                <div className="service-card">
-                    <FaPython />
-                    <h3>Python Applications</h3>
-                    <p>
-                        Automation, desktop applications and AI projects.
-                    </p>
-
                 </div>
 
                 <div className="service-card">
                     <FaPalette />
-                    <h3>Graphic design</h3>
+                    <h3>Graphic Design</h3>
                     <p>
-                        Logos, Posters, Flyers and Branding.
+                        Eye-catching Canva designs including flyers, posters, logos, and social media branding.
                     </p>
-
                 </div>
 
                 <div className="service-card">
-                    <FaMobileAlt />
-                    <h3>Responsive Design</h3> 
+                    <FaBullhorn />
+                    <h3>Digital Marketing</h3>
                     <p>
-                        Websites optmized for desktop, tablets and mobile.
+                        Full social media account management and end-to-end digital marketing roadmaps to grow your brand.
                     </p>
+                </div>
 
+                <div className="service-card">
+                    <FaPenNib />
+                    <h3>Copywriting</h3>
+                    <p>
+                        Persuasive, conversion-focused copy for websites, ads, product pages, and social campaigns.
+                    </p>
                 </div>
 
             </div>
@@ -116,23 +105,13 @@ function Services(){
                     </label>
 
                     <select id="service">
-
                         <option value="">Select a Service</option>
-
-                        <option>Website Development</option>
-
-                        <option>Frontend Development</option>
-
-                        <option>Backend Development</option>
-
-                        <option>Python Application</option>
-
+                        <option>Web Development</option>
+                        <option>Databases & APIs</option>
                         <option>Graphic Design</option>
-
-                        <option>Responsive Website</option>
-
+                        <option>Digital Marketing</option>
+                        <option>Copywriting</option>
                         <option>Other</option>
-
                     </select>
 
                     <label htmlFor="description">
@@ -164,8 +143,7 @@ function Services(){
                         id="deadline"
                     />
 
-                    {error && <p
-                    className="form-error">{error}</p>}
+                    {error && <p className="form-error">{error}</p>}
 
                     <button type="submit">
                         Hire Me on WhatsApp
@@ -174,7 +152,7 @@ function Services(){
                 </form>
 
             </div>
-        
+
         </section>
     );
 }

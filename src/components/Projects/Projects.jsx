@@ -66,6 +66,52 @@ function Projects() {
 
                 </div>
 
+                <div className="project-card">
+
+                    <h3>Lakeisha Caterers</h3>
+
+                    <p>
+                        A responsive catering website designed to showcase event menus,
+                        services, and booking details.
+                    </p>
+
+                    <div className="project-buttons">
+
+                        <a
+                            href="https://lakeisha-caterers.vercel.app"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            Live Demo
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div className="project-card">
+
+                    <h3>Lady CK Collections</h3>
+
+                    <p>
+                        A stylish boutique showcase presenting fashion collections
+                        with a clean, mobile-friendly layout.
+                    </p>
+
+                    <div className="project-buttons">
+
+                        <a
+                            href="https://lady-ck-collections.vercel.app"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            Live Demo
+                        </a>
+
+                    </div>
+
+                </div>
+
             </div>
 
         </section>
